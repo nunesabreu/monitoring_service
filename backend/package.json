@@ -1,0 +1,32 @@
+{
+  "name": "price-tracker-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "dev:worker": "tsx watch src/worker/index.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:worker": "node dist/worker/index.js",
+    "db:migrate": "prisma migrate deploy",
+    "db:generate": "prisma generate",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@prisma/client": "^5.15.0",
+    "axios": "^1.7.2",
+    "bullmq": "^5.8.3",
+    "cheerio": "^1.0.0",
+    "fastify": "^4.28.1",
+    "ioredis": "^5.4.1",
+    "stripe": "^16.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "prisma": "^5.15.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  }
+}
